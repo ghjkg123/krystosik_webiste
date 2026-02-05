@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python3:*)",
+      "Bash(curl:*)",
+      "Bash(pkill:*)",
+      "Bash(du:*)",
+      "Bash(ls:*)",
+      "Bash(printf:*)",
+      "Bash(wc:*)",
+      "Bash(grep:*)",
+      "Bash(tr -d ' ' echo \"\" echo \"=== Szczegóły - co dokładnie zostało ===\" grep -oh \"[a-zA-Z_-]*framer[a-zA-Z_-]*\" index_new.html css/*.css js/*.mjs js/*.js)",
+      "Bash(echo \"=== Szukam ''framer'' we wszystkich plikach projektu ===\" grep -ri \"framer\" index_new.html css/ js/ --include=\"*.html\" --include=\"*.css\" --include=\"*.mjs\" --include=\"*.js\")",
+      "Bash(lsof:*)"
+    ]
+  }
+}
